@@ -1,0 +1,28 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-canvas: #f7f4f0;
+  --color-card: #ffffff;
+  --color-lilac: #e9e1ef;
+  --color-lavender: #8b78a1;
+  --color-plum: #403747;
+  --color-muted: #8b78a1;
+  --color-butter: #e8c978;
+}
+html { overflow-x: clip; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body {
+  @apply bg-canvas font-body text-plum antialiased;
+}
+::selection { background: rgba(139, 120, 161, 0.28); color: #403747; }
+:focus-visible { outline: 2px solid #8b78a1; outline-offset: 3px; }
+
+.glass {
+  background: rgba(233, 225, 239, 0.92);
+  border: 1px solid rgba(64, 55, 71, 0.1);
+  box-shadow: 0 8px 20px rgba(64, 55, 71, 0.045);
+  -webkit-backdrop-filter: blur(10px); backdrop-filter: blur(10px);
+}
